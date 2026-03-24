@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Random Quote Generator</title>
+</head>
+<body>
+
+    <h2>Click the button to get a famous quote</h2>
+
+    <!-- Button -->
+    <button id="quoteBtn">Click me to get a famous quote</button>
+
+    <!-- Area to display quote -->
+    <p id="quoteDisplay"></p>
+
+    <script>
+        // Array of 10 quotes (local data structure)
+        const quotes = [
+            "The only limit to our realization of tomorrow is our doubts of today. – Franklin D. Roosevelt",
+            "In the middle of every difficulty lies opportunity. – Albert Einstein",
+            "Do what you can, with what you have, where you are. – Theodore Roosevelt",
+            "Success is not final, failure is not fatal. – Winston Churchill",
+            "Happiness depends upon ourselves. – Aristotle",
+            "Turn your wounds into wisdom. – Oprah Winfrey",
+            "The best way to predict the future is to create it. – Peter Drucker",
+            "Life is what happens when you're busy making other plans. – John Lennon",
+            "Believe you can and you're halfway there. – Theodore Roosevelt",
+            "Act as if what you do makes a difference. It does. – William James"
+        ];
+
+        // Grab button and display element
+        const button = document.getElementById("quoteBtn");
+        const display = document.getElementById("quoteDisplay");
+
+        // Event listener for left-click
+        button.addEventListener("click", function () {
+
+            // Generate random index
+            const randomIndex = Math.floor(Math.random() * quotes.length);
+
+            // Display random quote
+            display.textContent = quotes[randomIndex];
+
+        });
+    </script>
+
+</body>
+</html>
